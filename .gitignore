@@ -1,22 +1,18 @@
-# Ignore everything
-*
-# Allow folders so their contents can be matched
-!*/
-# Allow only site files
-!*.html
-!*.css
-!*.js
-!*.png
-!*.jpg
-!*.jpeg
-!*.gif
-!*.svg
-!*.webp
-!*.ico
-!*.woff
-!*.woff2
-!*.ttf
-!*.otf
-!*.eot
-!README.md
-!.gitignore
+# Publish only the website. Everything at the top level is ignored...
+/*
+
+# ...except the pages, styles, scripts, fonts, pictures and media the site uses
+!/*.html
+!/dashboard/
+!/css/
+!/js/
+!/fonts/
+!/images/
+!/media/
+!/favicon.svg
+# Tells GitHub Pages to serve the files as they are
+!/.nojekyll
+!/.gitignore
+
+# Mac folder settings, wherever they turn up
+.DS_Store
