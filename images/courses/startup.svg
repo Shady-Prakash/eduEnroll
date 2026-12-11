@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="A rocket taking off past a light bulb and stars">
+<title>A rocket taking off past a light bulb and stars</title>
+<rect width="640" height="360" fill="#f8e1fb"/>
+<circle cx="560" cy="60" r="120" fill="#ffffff" opacity="0.45"/>
+<circle cx="70" cy="330" r="110" fill="#ffffff" opacity="0.35"/>
+<circle cx="600" cy="300" r="26" fill="#a21caf" opacity="0.12"/>
+<circle cx="60" cy="70" r="14" fill="#a21caf" opacity="0.16"/>
+<ellipse cx="320" cy="320" rx="210" ry="14" fill="#701a75" opacity="0.10"/>
+
+<path d="M250 300c10-40 40-60 70-60s60 20 70 60z" fill="#ffffff" opacity=".9"/>
+<circle cx="270" cy="290" r="24" fill="#ffffff"/><circle cx="370" cy="290" r="24" fill="#ffffff"/>
+<path d="M300 236c-6 24 0 44 20 64 20-20 26-40 20-64z" fill="#ffc94d" stroke="#701a75" stroke-width="4" stroke-linejoin="round"/>
+<path d="M320 40c44 30 60 90 40 160h-80c-20-70-4-130 40-160z" fill="#ffffff" stroke="#701a75" stroke-width="5" stroke-linejoin="round"/>
+<path d="M320 40c22 15 38 36 46 62h-92c8-26 24-47 46-62z" fill="#a21caf" stroke="#701a75" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="320" cy="140" r="20" fill="#f8e1fb" stroke="#701a75" stroke-width="5"/>
+<path d="M282 160l-34 40v30l40-30M358 160l34 40v30l-40-30" fill="#a21caf" stroke="#701a75" stroke-width="5" stroke-linejoin="round"/>
+<rect x="300" y="200" width="40" height="18" rx="4" fill="#701a75"/>
+<circle cx="480" cy="120" r="36" fill="#ffc94d" stroke="#701a75" stroke-width="5"/>
+<rect x="466" y="156" width="28" height="22" rx="4" fill="#ffffff" stroke="#701a75" stroke-width="4"/>
+<path d="M470 120l10 12 10-12" fill="none" stroke="#701a75" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480 66v-16M520 82l12-12M440 82l-12-12" stroke="#701a75" stroke-width="4" stroke-linecap="round"/>
+<path d="M160 90l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#a21caf"/><path d="M190 190l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#ffc94d"/>
+
+</svg>

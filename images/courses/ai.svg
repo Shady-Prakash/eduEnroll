@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="A network of connected nodes beside a chat bubble with a spark">
+<title>A network of connected nodes beside a chat bubble with a spark</title>
+<rect width="640" height="360" fill="#ece4fd"/>
+<circle cx="560" cy="60" r="120" fill="#ffffff" opacity="0.45"/>
+<circle cx="70" cy="330" r="110" fill="#ffffff" opacity="0.35"/>
+<circle cx="600" cy="300" r="26" fill="#6d28d9" opacity="0.12"/>
+<circle cx="60" cy="70" r="14" fill="#6d28d9" opacity="0.16"/>
+<ellipse cx="320" cy="320" rx="210" ry="14" fill="#4c1d95" opacity="0.10"/>
+
+<g stroke="#4c1d95" stroke-width="3" opacity=".55">
+<path d="M150 110l90 40M150 110l90 100M150 190l90-40M150 190l90 20M150 270l90-60M150 270l90-120M240 150l90 30M240 210l90-30M240 150l90 90M240 210l90 30"/>
+</g>
+<g stroke="#4c1d95" stroke-width="4">
+<circle cx="150" cy="110" r="18" fill="#ffffff"/><circle cx="150" cy="190" r="18" fill="#ffffff"/><circle cx="150" cy="270" r="18" fill="#ffffff"/>
+<circle cx="240" cy="150" r="20" fill="#6d28d9"/><circle cx="240" cy="210" r="20" fill="#6d28d9"/>
+<circle cx="330" cy="180" r="22" fill="#ffc94d"/><circle cx="330" cy="240" r="16" fill="#ffffff"/>
+</g>
+<path d="M390 80h170a20 20 0 0 1 20 20v100a20 20 0 0 1-20 20H450l-34 30v-30h-26a20 20 0 0 1-20-20V100a20 20 0 0 1 20-20z" fill="#6d28d9" stroke="#4c1d95" stroke-width="4" stroke-linejoin="round"/>
+<rect x="400" y="110" width="140" height="12" rx="6" fill="#ffffff"/><rect x="400" y="134" width="110" height="12" rx="6" fill="#ffffff" opacity=".75"/><rect x="400" y="158" width="126" height="12" rx="6" fill="#ffffff" opacity=".55"/>
+<path d="M560 60l8 22 22 8-22 8-8 22-8-22-22-8 22-8z" fill="#ffc94d" stroke="#4c1d95" stroke-width="3" stroke-linejoin="round"/>
+<path d="M520 250l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#ffc94d"/>
+
+</svg>

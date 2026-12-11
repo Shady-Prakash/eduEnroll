@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Speech bubbles saying hello in different languages">
+<title>Speech bubbles saying hello in different languages</title>
+<rect width="640" height="360" fill="#def0d9"/>
+<circle cx="560" cy="60" r="120" fill="#ffffff" opacity="0.45"/>
+<circle cx="70" cy="330" r="110" fill="#ffffff" opacity="0.35"/>
+<circle cx="600" cy="300" r="26" fill="#35702a" opacity="0.12"/>
+<circle cx="60" cy="70" r="14" fill="#35702a" opacity="0.16"/>
+<ellipse cx="320" cy="320" rx="210" ry="14" fill="#25521d" opacity="0.10"/>
+
+<path d="M120 80h190a20 20 0 0 1 20 20v80a20 20 0 0 1-20 20H200l-40 34v-34h-40a20 20 0 0 1-20-20v-80a20 20 0 0 1 20-20z" fill="#35702a" stroke="#25521d" stroke-width="5" stroke-linejoin="round"/>
+<text x="215" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="44" fill="#ffffff">Hello</text>
+<path d="M350 150h170a20 20 0 0 1 20 20v70a20 20 0 0 1-20 20h-20v34l-40-34h-110a20 20 0 0 1-20-20v-70a20 20 0 0 1 20-20z" fill="#ffffff" stroke="#25521d" stroke-width="5" stroke-linejoin="round"/>
+<text x="435" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="40" fill="#25521d">Hola!</text>
+<path d="M410 52h110a16 16 0 0 1 16 16v44a16 16 0 0 1-16 16h-70l-26 22v-22h-14a16 16 0 0 1-16-16V68a16 16 0 0 1 16-16z" fill="#ffc94d" stroke="#25521d" stroke-width="4" stroke-linejoin="round"/>
+<text x="465" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#25521d">Ciao</text>
+<path d="M150 250h90a14 14 0 0 1 14 14v26a14 14 0 0 1-14 14h-90a14 14 0 0 1-14-14v-26a14 14 0 0 1 14-14z" fill="#ffffff" stroke="#25521d" stroke-width="4"/>
+<circle cx="172" cy="277" r="6" fill="#35702a"/><circle cx="195" cy="277" r="6" fill="#35702a" opacity=".7"/><circle cx="218" cy="277" r="6" fill="#35702a" opacity=".4"/>
+
+</svg>

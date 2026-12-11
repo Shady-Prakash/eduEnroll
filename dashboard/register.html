@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" data-access="student">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register | eduEnroll</title>
+  <meta name="description" content="Register for your chosen courses in three short steps.">
+  <meta name="theme-color" content="#0b5d4a">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <script src="../js/brand.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/catalogue-data.js" defer></script>
+  <script src="../js/lesson-content.js" defer></script>
+  <script src="../js/model.js" defer></script>
+  <script src="../js/demo-data.js" defer></script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/pickers.js" defer></script>
+  <script src="../js/dash-common.js" defer></script>
+  <script src="../js/dash-find.js" defer></script>
+  <script src="../js/pay.js" defer></script>
+  <script src="../js/register.js" defer></script>
+</head>
+<body class="dash">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <main id="main" class="dash-main" tabindex="-1">
+    <div class="dash-title">
+      <h1>Course registration</h1>
+      <p class="text-muted">Three short steps for <span data-fill="term">next term</span>. Nothing is sent until you submit at the end.</p>
+    </div>
+    <noscript><p class="alert alert--error">Please turn on JavaScript to use the dashboard.</p></noscript>
+    <div data-enrolment-notice></div>
+    <ol class="stepper" aria-label="Registration progress">
+      <li aria-current="step">1. Courses</li>
+      <li>2. Your details</li>
+      <li>3. Pay and review</li>
+    </ol>
+    <div class="reg-layout">
+      <form id="reg-form" class="form-card" novalidate>
+        <div id="reg-alert" class="alert alert--error" role="alert" tabindex="-1"></div>
+
+        <div class="reg-step" data-step="1">
+          <h2 tabindex="-1">Check your courses</h2>
+          <ul id="picked" class="picked-list"></ul>
+          <div class="field">
+            <label for="add-course">Add another course</label>
+            <div class="add-line">
+              <select id="add-course"></select>
+              <button class="btn btn--ghost" type="button" id="add-course-btn">Add</button>
+            </div>
+          </div>
+          <h3>Your week</h3>
+          <div id="reg-week"></div>
+          <div class="form-actions">
+            <a class="btn btn--ghost" href="courses.html">Back to courses</a>
+            <button class="btn" type="submit">Continue to your details</button>
+          </div>
+        </div>
+
+        <div class="reg-step" data-step="2" hidden>
+          <h2 tabindex="-1">Your details</h2>
+          <p class="text-muted">Fields marked <span class="req" aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+          <fieldset>
+          <legend class="visually-hidden">Your details</legend>
+          <div class="form-row">
+            <div class="field">
+              <label for="first">First name <span class="req" aria-hidden="true">*</span></label>
+              <input id="first" name="first" type="text" required minlength="2" maxlength="40" autocomplete="given-name" aria-describedby="first-err">
+              <span class="field-error" id="first-err"></span>
+            </div>
+            <div class="field">
+              <label for="last">Last name <span class="req" aria-hidden="true">*</span></label>
+              <input id="last" name="last" type="text" required minlength="2" maxlength="40" autocomplete="family-name" aria-describedby="last-err">
+              <span class="field-error" id="last-err"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" required autocomplete="email" aria-describedby="email-err">
+              <span class="field-error" id="email-err"></span>
+            </div>
+            <div class="field">
+              <label for="phone">Mobile <span class="optional">(optional)</span></label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" pattern="^(\+?61|0)4\d{8}$" autocomplete="tel" aria-describedby="phone-hint phone-err">
+              <span class="hint" id="phone-hint">Australian mobile, e.g. 0412 345 678</span>
+              <span class="field-error" id="phone-err"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="sid">Student ID <span class="optional">(optional)</span></label>
+              <input id="sid" name="sid" type="text" pattern="^[A-Za-z]{2}\d{6}$" aria-describedby="sid-hint sid-err">
+              <span class="hint" id="sid-hint">Two letters, six digits, e.g. EE123456. New learners can skip this.</span>
+              <span class="field-error" id="sid-err"></span>
+            </div>
+            <div class="field">
+              <label for="dob">Date of birth <span class="req" aria-hidden="true">*</span></label>
+              <input id="dob" name="dob" type="date" required autocomplete="bday" aria-describedby="dob-hint dob-err">
+              <span class="hint" id="dob-hint">You must be 16 or older.</span>
+              <span class="field-error" id="dob-err"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="needs">Accessibility or learning support needs <span class="optional">(optional)</span></label>
+            <textarea id="needs" name="needs" maxlength="400" aria-describedby="needs-hint"></textarea>
+            <span class="hint" id="needs-hint">Tell us how we can help, for example captions or extra time.</span>
+          </div>
+        </fieldset>
+          <div class="form-actions">
+            <button class="btn btn--ghost" type="button" data-back>Back</button>
+            <button class="btn" type="submit">Continue to review</button>
+          </div>
+        </div>
+
+        <div class="reg-step" data-step="3" hidden>
+          <h2 tabindex="-1">Pay and review</h2>
+          <fieldset>
+          <legend class="visually-hidden">Payment</legend>
+          <div class="field">
+            <span class="label" id="mode-label">How will you pay? <span class="req" aria-hidden="true">*</span></span>
+            <div role="radiogroup" class="pay-methods" aria-labelledby="mode-label" aria-describedby="pay-err">
+              <div class="choice choice--card"><input type="radio" id="pay-card" name="pay" value="card" checked><label for="pay-card">Card</label></div>
+              <div class="choice choice--card"><input type="radio" id="pay-employer" name="pay" value="invoice"><label for="pay-employer">Employer invoice</label></div>
+              <div class="choice choice--card"><input type="radio" id="pay-scholar" name="pay" value="waiver"><label for="pay-scholar">Scholarship</label></div>
+            </div>
+            <span class="field-error" id="pay-err"></span>
+          </div>
+          <div id="pay-panel" aria-live="polite"></div>
+        </fieldset>
+          <div class="flex-between"><h3 class="mb-0">Check your details</h3><button class="btn btn--sm btn--quiet" type="button" data-back>Edit details</button></div>
+          <dl class="review-list" id="review"></dl>
+          <fieldset>
+          <legend class="visually-hidden">Agreements</legend>
+          <div class="choice"><input type="checkbox" id="terms" name="terms" aria-describedby="terms-err"><label for="terms">I agree to the <a href="../privacy.html" target="_blank" rel="noopener">terms and privacy notice<span class="visually-hidden"> (opens in a new tab)</span></a>. <span class="req" aria-hidden="true">*</span></label></div>
+          <span class="field-error" id="terms-err"></span>
+        </fieldset>
+          <div class="form-actions">
+            <button class="btn btn--ghost" type="button" data-back>Back</button>
+            <button class="btn" type="submit" id="reg-submit">Submit registration</button>
+          </div>
+        </div>
+      </form>
+
+      <aside aria-label="Registration summary">
+        <div class="panel">
+          <h2>Summary</h2>
+          <div id="summary"></div>
+        </div>
+        <div class="panel">
+          <h2>Course load</h2>
+          <div data-load-card id="load-card"></div>
+        </div>
+        <div class="panel">
+          <h2>Checks</h2>
+          <ul class="checks" id="checks" aria-live="polite"></ul>
+        </div>
+      </aside>
+    </div>
+
+    <section id="confirmation" class="form-card" hidden tabindex="-1" aria-labelledby="conf-title">
+      <h2 id="conf-title">Request sent</h2>
+      <div id="conf-body"></div>
+      <div class="actions">
+        <a class="btn" href="student.html">Go to my learning</a>
+        <button class="btn btn--ghost" type="button" onclick="window.print()">Print confirmation</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,22 @@
+# Ignore everything
+*
+# Allow folders so their contents can be matched
+!*/
+# Allow only site files
+!*.html
+!*.css
+!*.js
+!*.png
+!*.jpg
+!*.jpeg
+!*.gif
+!*.svg
+!*.webp
+!*.ico
+!*.woff
+!*.woff2
+!*.ttf
+!*.otf
+!*.eot
+!README.md
+!.gitignore

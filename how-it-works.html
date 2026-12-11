@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works | eduEnroll</title>
+  <meta name="description" content="How registration, payment, approval and learning work at eduEnroll, with term dates.">
+  <meta name="theme-color" content="#0b5d4a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/brand.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/catalogue-data.js" defer></script>
+  <script src="js/lesson-content.js" defer></script>
+  <script src="js/model.js" defer></script>
+  <script src="js/demo-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/explore.js" defer></script>
+  <script src="js/how.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span>eduEnroll <small>Online Course Registration</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="bars" aria-hidden="true"></span> Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+        <li class="nav-explore"><a href="courses.html" data-explore>Explore</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="how-it-works.html" aria-current="page">How it works</a></li>
+        <li><a href="teachers.html">Teachers</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-search"><form class="site-search" action="courses.html" role="search"><label for="site-q" class="visually-hidden">Search courses</label><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.500-3.500"/></svg><input id="site-q" name="q" type="search" placeholder="Search courses" enterkeyhint="search"></form></li>
+        <li class="nav-cta"><a href="login.html" data-auth-link>Log in</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-banner page-banner--rich">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol><li><a href="index.html">Home</a></li><li aria-current="page">How it works</li></ol>
+        </nav>
+        <p class="kicker">How it works</p>
+        <h1>From browsing to your first lesson in minutes</h1>
+        <p>Find a course, plan your term, register once and start learning: chapters of video lessons, resources to download, quizzes and a certificate at the end.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="kicker">Your journey</p>
+          <h2 id="journey-title">Six steps, one portal</h2>
+          <p>Every step happens in the same place, and the portal checks the details for you.</p>
+        </div>
+        <ol class="journey">
+          <li data-reveal><span class="journey-icon" aria-hidden="true">01</span><h3>Find a course</h3><p>Search by name or study area. Each course page shows its chapters, class time, fee, teacher and reviews, with free preview lessons.</p></li>
+          <li data-reveal><span class="journey-icon" aria-hidden="true">02</span><h3>Plan your term</h3><p>Pick up to <b data-load-usual>4</b> courses a term on your timetable. Clashes and missing prerequisites show up straight away.</p></li>
+          <li data-reveal><span class="journey-icon" aria-hidden="true">03</span><h3>Register and pay</h3><p>One form: your details, then a test card. The fee is held, not taken, until your place is confirmed.</p></li>
+          <li data-reveal><span class="journey-icon" aria-hidden="true">04</span><h3>Get approved</h3><p>An administrator checks seats and prerequisites. Approved: the fee is taken. Not approved: the hold is released.</p></li>
+          <li data-reveal><span class="journey-icon" aria-hidden="true">05</span><h3>Learn chapter by chapter</h3><p>Watch video lessons, read notes, download handouts and take quizzes. The player remembers where you stopped.</p></li>
+          <li data-reveal><span class="journey-icon" aria-hidden="true">06</span><h3>Earn your certificate</h3><p>Finish every lesson to unlock a certificate you can print or save as a PDF. Then tell others what you thought.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="video-title">
+      <div class="container about-split">
+        <div data-reveal>
+          <p class="kicker">Watch</p>
+          <h2 id="video-title">Registering in under 20 seconds</h2>
+          <p>This short video walks through finding a course, selecting it and confirming your registration. Captions are available from the player menu.</p>
+          <ul class="tick-list"><li>Clash and prerequisite checks as you choose</li><li>One form, with a final check before you send it</li><li>Your timetable updates the moment you're approved</li></ul>
+        </div>
+        <div class="video-frame" data-reveal>
+          <video controls preload="none" poster="media/intro-poster.jpg" width="1280" height="720" aria-describedby="video-desc">
+            <source src="media/intro.webm" type="video/webm">
+            <source src="media/intro.mp4" type="video/mp4">
+            <track kind="captions" src="media/intro-captions.vtt" srclang="en" label="English" default>
+            Your browser does not support HTML5 video. <a href="media/intro.mp4">Download the video</a>.
+          </video>
+          <p id="video-desc" class="visually-hidden">Animated walkthrough of the registration process in four steps.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="inside-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="kicker">Inside every course</p>
+          <h2 id="inside-title">Learn the way the best online courses work</h2>
+          <p>Open a course and the sidebar becomes its contents: numbered chapters, each with its lessons, resources and quizzes.</p>
+        </div>
+        <ul class="bento">
+          <li class="bento-tile bento-tile--wide" data-reveal><span class="bento-icon" aria-hidden="true">▶</span><h3>Chapters of video lessons</h3><p>Short videos that resume where you left off and tick themselves off when watched. Notes you write keep the moment in the video.</p></li>
+          <li class="bento-tile" data-reveal><span class="bento-icon" aria-hidden="true">⤓</span><h3>Resources to download</h3><p>Handouts, slides, worksheets and code: PDF, Word, PowerPoint, Excel or any file your teacher adds.</p><p class="file-chips" aria-hidden="true"><span>PDF</span><span>DOCX</span><span>PPTX</span><span>XLSX</span></p></li>
+          <li class="bento-tile" data-reveal><span class="bento-icon" aria-hidden="true">✓</span><h3>Quizzes and assessments</h3><p>Check what you've learned, submit work, and see marks and feedback in one list.</p></li>
+          <li class="bento-tile" data-reveal><span class="bento-icon" aria-hidden="true">◷</span><h3>A timetable that knows your week</h3><p>Live classes by day or week, with any change your teacher makes.</p></li>
+          <li class="bento-tile" data-reveal><span class="bento-icon" aria-hidden="true">★</span><h3>Certificates and reviews</h3><p>Finish every lesson for a certificate of completion. Rate the course so the next student knows what to expect, and see your teacher's replies.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="money-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="kicker">Fees and course load</p>
+          <h2 id="money-title">Clear rules, no surprises</h2>
+        </div>
+        <div class="rule-grid">
+          <article class="rule-card" data-reveal>
+            <h3>Your fee is held, not taken</h3>
+            <p>When you register, your card is checked and the fee is put on hold. It's only taken once an administrator approves your place, and the hold is released if they don't.</p>
+          </article>
+          <article class="rule-card" data-reveal>
+            <h3><span data-load-usual>4</span> courses a term</h3>
+            <p>Most students take up to <span data-load-usual>4</span> courses a term. An administrator can raise this to <span data-load-most>6</span>, for example to repeat a course you didn't pass and still finish on time.</p>
+          </article>
+          <article class="rule-card" data-reveal>
+            <h3>Waitlists when a course is full</h3>
+            <p>If a course is full you can still ask for a place. You join the waitlist and hear as soon as a seat opens.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="terms-title">
+      <div class="container container--narrow">
+        <div class="section-head" data-reveal>
+          <p class="kicker">Calendar</p>
+          <h2 id="terms-title">Term dates</h2>
+          <p>Courses run from each term's first week. Most close for registration about a week before the term starts.</p>
+        </div>
+        <div id="term-dates" data-reveal></div>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="audio-title">
+      <div class="container container--narrow">
+        <div class="audio-card" data-reveal>
+          <div>
+            <p class="kicker">Listen</p>
+            <h2 id="audio-title">Your first day</h2>
+            <p>A short welcome chime plays when new learners first open the student dashboard. The message that goes with it is below.</p>
+          </div>
+          <audio controls preload="none">
+            <source src="media/welcome.mp3" type="audio/mpeg">
+            <source src="media/welcome.ogg" type="audio/ogg">
+            Your browser does not support HTML5 audio.
+          </audio>
+          <details class="accordion"><summary>Read the welcome message</summary>
+            <div class="acc-body"><p>Welcome to <span data-brand="name">eduEnroll</span>. Your courses, lessons and deadlines are waiting in My Learning. If you need help, our support team replies within one business day. Enjoy your learning!</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container">
+        <div>
+          <h2 id="cta-title" data-fill="cta-title">Register for next term</h2>
+          <p data-fill="cta-text">Log in to choose your courses.</p>
+        </div>
+        <a class="btn" href="login.html" data-auth-link>Log in to register</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="f-about">
+          <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="" width="36" height="36">
+            <span>eduEnroll <small>Online Course Registration</small></span>
+          </a>
+          <h2 id="f-about" class="visually-hidden">About <span data-brand="name">eduEnroll</span></h2>
+          <p>Short, practical online courses with simple registration, clear timetables and a friendly learning space.</p>
+        </section>
+        <nav aria-labelledby="f-explore">
+          <h2 id="f-explore">Explore</h2>
+          <ul>
+            <li><a href="courses.html">Course catalogue</a></li>
+            <li><a href="how-it-works.html">How it works and term dates</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+            <li><a href="login.html" data-auth-link>Log in</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="f-help">
+          <h2 id="f-help">Help</h2>
+          <ul>
+            <li><a href="about.html#faq">FAQs</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="privacy.html">Privacy &amp; ethics</a></li>
+            <li><a href="mailto:hello@eduenroll.example" data-brand="email">hello@eduenroll.example</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="f-news">
+          <h2 id="f-news">Term updates</h2>
+          <p>Get an email when registration opens.</p>
+          <form id="newsletter-form" class="newsletter" novalidate>
+            <label for="news-email" class="visually-hidden">Email address</label>
+            <input id="news-email" type="email" required placeholder="you@example.com" autocomplete="email">
+            <button class="btn btn--accent btn--sm" type="submit">Join</button>
+          </form>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span data-year>2026</span> <span data-brand="name">eduEnroll</span>. A student project for ICT726 – sample content only.</p>
+        <p class="mb-0"><a href="#main">Back to top &uarr;</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="A cloud connected to a stack of servers">
+<title>A cloud connected to a stack of servers</title>
+<rect width="640" height="360" fill="#e0e8f4"/>
+<circle cx="560" cy="60" r="120" fill="#ffffff" opacity="0.45"/>
+<circle cx="70" cy="330" r="110" fill="#ffffff" opacity="0.35"/>
+<circle cx="600" cy="300" r="26" fill="#3d5f91" opacity="0.12"/>
+<circle cx="60" cy="70" r="14" fill="#3d5f91" opacity="0.16"/>
+<ellipse cx="320" cy="320" rx="210" ry="14" fill="#2a4469" opacity="0.10"/>
+
+<path d="M210 170a56 56 0 0 1 8-111 76 76 0 0 1 140-14 60 60 0 0 1 104 46 46 46 0 0 1-10 91H222a40 40 0 0 1-12-12z" fill="#ffffff" stroke="#2a4469" stroke-width="4" stroke-linejoin="round"/>
+<path d="M260 140a40 40 0 0 1 46-36" fill="none" stroke="#3d5f91" stroke-width="6" stroke-linecap="round" opacity=".5"/>
+<path d="M320 196v40" stroke="#2a4469" stroke-width="4" stroke-dasharray="6 8" stroke-linecap="round"/>
+<path d="M300 216l20 20 20-20" fill="none" stroke="#3d5f91" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g stroke="#2a4469" stroke-width="4">
+<rect x="230" y="244" width="180" height="30" rx="8" fill="#3d5f91"/>
+<rect x="230" y="280" width="180" height="30" rx="8" fill="#2a4469"/>
+</g>
+<circle cx="252" cy="259" r="5" fill="#ffc94d"/><circle cx="270" cy="259" r="5" fill="#ffffff"/><rect x="330" y="255" width="64" height="8" rx="4" fill="#ffffff" opacity=".7"/>
+<circle cx="252" cy="295" r="5" fill="#ffc94d"/><circle cx="270" cy="295" r="5" fill="#ffffff"/><rect x="330" y="291" width="64" height="8" rx="4" fill="#ffffff" opacity=".5"/>
+<path d="M480 210a30 30 0 0 1 6-59 42 42 0 0 1 78 6 26 26 0 0 1-4 53z" fill="#3d5f91" opacity=".35"/>
+<path d="M90 150a22 22 0 0 1 4-43 30 30 0 0 1 56 4 20 20 0 0 1-2 39z" fill="#3d5f91" opacity=".25"/>
+
+</svg>

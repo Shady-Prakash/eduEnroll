@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="A pen drawing a curve beside colour swatches and a wireframe">
+<title>A pen drawing a curve beside colour swatches and a wireframe</title>
+<rect width="640" height="360" fill="#fbdfea"/>
+<circle cx="560" cy="60" r="120" fill="#ffffff" opacity="0.45"/>
+<circle cx="70" cy="330" r="110" fill="#ffffff" opacity="0.35"/>
+<circle cx="600" cy="300" r="26" fill="#ad2a66" opacity="0.12"/>
+<circle cx="60" cy="70" r="14" fill="#ad2a66" opacity="0.16"/>
+<ellipse cx="320" cy="320" rx="210" ry="14" fill="#7f1b49" opacity="0.10"/>
+
+<rect x="110" y="70" width="230" height="220" rx="16" fill="#ffffff" stroke="#7f1b49" stroke-width="4"/>
+<rect x="130" y="92" width="190" height="60" rx="8" fill="#fbdfea"/><path d="M130 92l190 60M320 92l-190 60" stroke="#ad2a66" stroke-width="2" opacity=".5"/>
+<rect x="130" y="166" width="120" height="12" rx="6" fill="#7f1b49" opacity=".5"/><rect x="130" y="188" width="160" height="10" rx="5" fill="#7f1b49" opacity=".25"/><rect x="130" y="206" width="140" height="10" rx="5" fill="#7f1b49" opacity=".25"/>
+<rect x="130" y="236" width="80" height="30" rx="15" fill="#ad2a66"/>
+<path d="M360 250C390 120 470 260 540 110" fill="none" stroke="#7f1b49" stroke-width="5" stroke-linecap="round"/>
+<path d="M360 250l-30-60M540 110l40 50" stroke="#ad2a66" stroke-width="3"/>
+<g fill="#ffffff" stroke="#7f1b49" stroke-width="4"><rect x="352" y="242" width="16" height="16"/><rect x="532" y="102" width="16" height="16"/></g>
+<circle cx="330" cy="190" r="8" fill="#ad2a66"/><circle cx="580" cy="160" r="8" fill="#ad2a66"/>
+<g transform="rotate(-35 470 200)"><rect x="456" y="150" width="30" height="90" rx="6" fill="#ffc94d" stroke="#7f1b49" stroke-width="4"/><path d="M456 240l15 30 15-30z" fill="#ffffff" stroke="#7f1b49" stroke-width="4" stroke-linejoin="round"/></g>
+<g stroke="#7f1b49" stroke-width="4"><circle cx="440" cy="290" r="16" fill="#ad2a66"/><circle cx="480" cy="290" r="16" fill="#ffc94d"/><circle cx="520" cy="290" r="16" fill="#fbdfea"/><circle cx="560" cy="290" r="16" fill="#7f1b49"/></g>
+
+</svg>

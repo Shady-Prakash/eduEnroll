@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us | eduEnroll</title>
+  <meta name="description" content="Who we are, how eduEnroll works for students, teachers and administrators, and answers to common questions.">
+  <meta name="theme-color" content="#0b5d4a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/brand.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/catalogue-data.js" defer></script>
+  <script src="js/lesson-content.js" defer></script>
+  <script src="js/model.js" defer></script>
+  <script src="js/demo-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/explore.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span>eduEnroll <small>Online Course Registration</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="bars" aria-hidden="true"></span> Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+        <li class="nav-explore"><a href="courses.html" data-explore>Explore</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="teachers.html">Teachers</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-search"><form class="site-search" action="courses.html" role="search"><label for="site-q" class="visually-hidden">Search courses</label><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.500-3.500"/></svg><input id="site-q" name="q" type="search" placeholder="Search courses" enterkeyhint="search"></form></li>
+        <li class="nav-cta"><a href="login.html" data-auth-link>Log in</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol><li><a href="index.html">Home</a></li><li aria-current="page">About</li></ol>
+        </nav>
+        <h1>About <span data-brand="name">eduEnroll</span></h1>
+        <p>We make it simple to sign up for quality short courses and to keep learning on track afterwards.</p>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="story-title">
+      <div class="container about-split">
+        <div>
+          <h2 id="story-title">From long queues to one simple form</h2>
+          <div class="prose-columns">
+            <p><span data-brand="name">eduEnroll</span> started as a fix for a familiar problem: learners wanted short courses, but signing up meant paper forms, email chains and surprise timetable clashes.</p>
+            <p>We built a single portal where you can compare courses, see live seat numbers and register in one go, with the rules checked for you.</p>
+            <p>After registration, the same portal becomes your learning space. Like Moodle, each course is organised in chapters with lessons, assignments, grades and announcements.</p>
+            <p>Teachers and administrators use the same system to post news, follow enrolments and support learners who need help.</p>
+          </div>
+        </div>
+        <img src="images/gallery/study-group.webp" alt="Illustration of four learners collaborating around a table with laptops and notes" width="1200" height="900" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="roles-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="roles-title">Built for everyone in the classroom</h2>
+        </div>
+        <div class="value-cards">
+          <article class="value-card role-student"><h3>Students</h3><p>Search courses, register, track progress, submit assignments and see grades and feedback.</p></article>
+          <article class="value-card role-teacher"><h3>Teachers</h3><p>Create courses, write their chapters and lessons, set quizzes and assessments, and mark work.</p></article>
+          <article class="value-card role-admin"><h3>Administrators</h3><p>Open enrolment, set seats, fees and closing dates, approve registrations and plan the timetable.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="team-title">Meet some of our teachers</h2>
+          <p>Fictional profiles created for this prototype.</p>
+        </div>
+        <div class="team-grid">
+          <div class="team-card cat-web"><span class="avatar" aria-hidden="true">MF</span><div><h3>Dr. Maya Fernando</h3><p>Web Development</p></div></div>
+          <div class="team-card cat-data"><span class="avatar" aria-hidden="true">AR</span><div><h3>Prof. Aisha Rahman</h3><p>Data &amp; Analytics</p></div></div>
+          <div class="team-card cat-design"><span class="avatar" aria-hidden="true">HS</span><div><h3>Hana Sato</h3><p>Design</p></div></div>
+          <div class="team-card cat-cyber"><span class="avatar" aria-hidden="true">RV</span><div><h3>Rahul Verma</h3><p>Cybersecurity</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="faq" aria-labelledby="faq-title">
+      <div class="container container--narrow">
+        <div class="section-head">
+          <h2 id="faq-title">Frequently asked questions</h2>
+        </div>
+        <div class="accordion">
+          <details open><summary>How many courses can I take in one term?</summary><div class="acc-body"><p>Up to four courses (24 credit points). The registration form stops you from adding more.</p></div></details>
+          <details><summary>What happens if a course is full?</summary><div class="acc-body"><p>You can still submit. You'll be placed on the waitlist and moved in automatically if a seat opens.</p></div></details>
+          <details><summary>Can I unenrol from a course?</summary><div class="acc-body"><p>Yes. Log in, open My learning and choose “Unenrol” (or “Withdraw” if it hasn’t been approved yet). Your seat is released straight away for someone else.</p></div></details>
+          <details><summary>Why does my registration say “Awaiting approval”?</summary><div class="acc-body"><p>Every registration is checked by a course administrator, who confirms prerequisites and seat numbers. Course activities unlock as soon as it’s approved.</p></div></details>
+          <details><summary>What is a prerequisite?</summary><div class="acc-body"><p>A course you need first. For example, a JavaScript course may need an HTML course. You may take both in the same term.</p></div></details>
+          <details><summary>Do I need special software?</summary><div class="acc-body"><p>A modern browser is enough for most courses. Course pages list any extra tools.</p></div></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="f-about">
+          <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="" width="36" height="36">
+            <span>eduEnroll <small>Online Course Registration</small></span>
+          </a>
+          <h2 id="f-about" class="visually-hidden">About <span data-brand="name">eduEnroll</span></h2>
+          <p>Short, practical online courses with simple registration, clear timetables and a friendly learning space.</p>
+        </section>
+        <nav aria-labelledby="f-explore">
+          <h2 id="f-explore">Explore</h2>
+          <ul>
+            <li><a href="courses.html">Course catalogue</a></li>
+            <li><a href="how-it-works.html">How it works and term dates</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+            <li><a href="login.html" data-auth-link>Log in</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="f-help">
+          <h2 id="f-help">Help</h2>
+          <ul>
+            <li><a href="about.html#faq">FAQs</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="privacy.html">Privacy &amp; ethics</a></li>
+            <li><a href="mailto:hello@eduenroll.example" data-brand="email">hello@eduenroll.example</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="f-news">
+          <h2 id="f-news">Term updates</h2>
+          <p>Get an email when registration opens.</p>
+          <form id="newsletter-form" class="newsletter" novalidate>
+            <label for="news-email" class="visually-hidden">Email address</label>
+            <input id="news-email" type="email" required placeholder="you@example.com" autocomplete="email">
+            <button class="btn btn--accent btn--sm" type="submit">Join</button>
+          </form>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span data-year>2026</span> <span data-brand="name">eduEnroll</span>. A student project for ICT726 – sample content only.</p>
+        <p class="mb-0"><a href="#main">Back to top &uarr;</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

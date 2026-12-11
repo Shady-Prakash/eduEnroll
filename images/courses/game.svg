@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="A game controller with platforms, a star and a coin">
+<title>A game controller with platforms, a star and a coin</title>
+<rect width="640" height="360" fill="#fde4e1"/>
+<circle cx="560" cy="60" r="120" fill="#ffffff" opacity="0.45"/>
+<circle cx="70" cy="330" r="110" fill="#ffffff" opacity="0.35"/>
+<circle cx="600" cy="300" r="26" fill="#b42318" opacity="0.12"/>
+<circle cx="60" cy="70" r="14" fill="#b42318" opacity="0.16"/>
+<ellipse cx="320" cy="320" rx="210" ry="14" fill="#7f1d14" opacity="0.10"/>
+
+<rect x="100" y="130" width="110" height="20" rx="6" fill="#7f1d14"/><rect x="440" y="120" width="110" height="20" rx="6" fill="#7f1d14"/>
+<rect x="300" y="110" width="80" height="20" rx="6" fill="#7f1d14" opacity=".7"/>
+<circle cx="495" cy="92" r="18" fill="#ffc94d" stroke="#7f1d14" stroke-width="4"/><rect x="491" y="82" width="8" height="20" rx="3" fill="#7f1d14" opacity=".4"/>
+<path d="M340 52l9 19 21 3-15 15 4 21-19-10-19 10 4-21-15-15 21-3z" fill="#ffc94d" stroke="#7f1d14" stroke-width="3" stroke-linejoin="round"/>
+<path d="M240 190c-40 0-62 30-70 70-6 30 18 46 40 30l36-28h148l36 28c22 16 46 0 40-30-8-40-30-70-70-70z" fill="#b42318" stroke="#7f1d14" stroke-width="5" stroke-linejoin="round"/>
+<path d="M232 226v36M214 244h36" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+<circle cx="398" cy="230" r="10" fill="#ffc94d"/><circle cx="424" cy="252" r="10" fill="#ffffff"/><circle cx="372" cy="252" r="10" fill="#ffffff" opacity=".7"/>
+<rect x="296" y="222" width="20" height="8" rx="4" fill="#ffffff" opacity=".6"/><rect x="324" y="222" width="20" height="8" rx="4" fill="#ffffff" opacity=".6"/>
+<rect x="140" y="96" width="26" height="34" rx="6" fill="#ffffff" stroke="#7f1d14" stroke-width="4"/><circle cx="153" cy="108" r="4" fill="#7f1d14"/>
+
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="A megaphone with social reactions and an email">
+<title>A megaphone with social reactions and an email</title>
+<rect width="640" height="360" fill="#fde6d8"/>
+<circle cx="560" cy="60" r="120" fill="#ffffff" opacity="0.45"/>
+<circle cx="70" cy="330" r="110" fill="#ffffff" opacity="0.35"/>
+<circle cx="600" cy="300" r="26" fill="#c2410c" opacity="0.12"/>
+<circle cx="60" cy="70" r="14" fill="#c2410c" opacity="0.16"/>
+<ellipse cx="320" cy="320" rx="210" ry="14" fill="#8a2d08" opacity="0.10"/>
+
+<path d="M170 160l170-70v190l-170-70z" fill="#c2410c" stroke="#8a2d08" stroke-width="5" stroke-linejoin="round"/>
+<rect x="130" y="150" width="50" height="70" rx="12" fill="#ffffff" stroke="#8a2d08" stroke-width="5"/>
+<path d="M160 220l14 60h30l-10-56" fill="#ffffff" stroke="#8a2d08" stroke-width="5" stroke-linejoin="round"/>
+<rect x="334" y="80" width="22" height="210" rx="11" fill="#8a2d08"/>
+<path d="M380 140c20 10 20 70 0 80M400 110c40 20 40 120 0 140" fill="none" stroke="#8a2d08" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+<path d="M470 70h90a14 14 0 0 1 14 14v46a14 14 0 0 1-14 14h-56l-22 20v-20h-12a14 14 0 0 1-14-14V84a14 14 0 0 1 14-14z" fill="#ffffff" stroke="#8a2d08" stroke-width="4" stroke-linejoin="round"/>
+<path d="M515 125c-18-12-26-20-26-30a10 10 0 0 1 26-6 10 10 0 0 1 26 6c0 10-8 18-26 30z" fill="#c2410c"/>
+<rect x="450" y="200" width="130" height="86" rx="12" fill="#ffc94d" stroke="#8a2d08" stroke-width="4"/>
+<path d="M452 206l63 44 63-44" fill="none" stroke="#8a2d08" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="580" cy="200" r="16" fill="#c2410c" stroke="#8a2d08" stroke-width="3"/><text x="580" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#ffffff">3</text>
+
+</svg>

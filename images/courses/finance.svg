@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Stacks of coins beside a growth chart and a bank card">
+<title>Stacks of coins beside a growth chart and a bank card</title>
+<rect width="640" height="360" fill="#d6f3e7"/>
+<circle cx="560" cy="60" r="120" fill="#ffffff" opacity="0.45"/>
+<circle cx="70" cy="330" r="110" fill="#ffffff" opacity="0.35"/>
+<circle cx="600" cy="300" r="26" fill="#04785a" opacity="0.12"/>
+<circle cx="60" cy="70" r="14" fill="#04785a" opacity="0.16"/>
+<ellipse cx="320" cy="320" rx="210" ry="14" fill="#064e3b" opacity="0.10"/>
+
+<g stroke="#064e3b" stroke-width="4">
+<ellipse cx="200" cy="290" rx="46" ry="14" fill="#ffc94d"/><rect x="154" y="250" width="92" height="40" fill="#ffc94d"/><ellipse cx="200" cy="250" rx="46" ry="14" fill="#ffc94d"/>
+<ellipse cx="200" cy="230" rx="46" ry="14" fill="#ffc94d"/><rect x="154" y="196" width="92" height="34" fill="#ffc94d"/><ellipse cx="200" cy="196" rx="46" ry="14" fill="#ffc94d"/>
+<ellipse cx="300" cy="290" rx="46" ry="14" fill="#04785a"/><rect x="254" y="160" width="92" height="130" fill="#04785a"/><ellipse cx="300" cy="160" rx="46" ry="14" fill="#04785a"/>
+</g>
+<path d="M254 200c30 10 62 10 92 0M254 240c30 10 62 10 92 0" fill="none" stroke="#064e3b" stroke-width="3" opacity=".5"/>
+<text x="300" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#ffffff">$</text>
+<rect x="380" y="70" width="190" height="130" rx="14" fill="#ffffff" stroke="#064e3b" stroke-width="4"/>
+<path d="M400 176l40-30 34 16 70-60" fill="none" stroke="#04785a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M516 100h30v30" fill="none" stroke="#04785a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="rotate(-8 470 270)"><rect x="390" y="226" width="160" height="96" rx="12" fill="#064e3b"/><rect x="390" y="248" width="160" height="16" fill="#ffffff" opacity=".3"/><rect x="406" y="284" width="30" height="20" rx="4" fill="#ffc94d"/><rect x="470" y="292" width="60" height="8" rx="4" fill="#ffffff" opacity=".6"/></g>
+
+</svg>

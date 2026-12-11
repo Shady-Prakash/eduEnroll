@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course Catalogue | eduEnroll</title>
+  <meta name="description" content="Search and filter every eduEnroll course by subject, level, price and study mode, and see seats left.">
+  <meta name="theme-color" content="#0b5d4a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/brand.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/catalogue-data.js" defer></script>
+  <script src="js/lesson-content.js" defer></script>
+  <script src="js/model.js" defer></script>
+  <script src="js/demo-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/explore.js" defer></script>
+  <script src="js/browse.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span>eduEnroll <small>Online Course Registration</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="bars" aria-hidden="true"></span> Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+        <li class="nav-explore"><a href="courses.html" data-explore>Explore</a></li>
+        <li><a href="courses.html" aria-current="page">Courses</a></li>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="teachers.html">Teachers</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-cta"><a href="login.html" data-auth-link>Log in</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-banner page-banner--rich browse-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol><li><a href="index.html">Home</a></li><li aria-current="page">Courses</li></ol>
+        </nav>
+        <p class="kicker">Course catalogue</p>
+        <h1>Find the course that fits your week</h1>
+        <p><span data-fill="term">The next term</span> starts on <span data-fill="starts">the date shown on each course</span>. Explore by study level and category, filter by day, time and price, then <a href="dashboard/courses.html">log in to choose your courses</a>.</p>
+        <div class="browse-search">
+          <label for="q" class="visually-hidden">Search courses</label>
+          <span class="hero-search-box"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" name="q" type="search" form="filters" placeholder="What do you want to learn?" autocomplete="off" aria-describedby="q-hint" aria-keyshortcuts="/"></span>
+          <kbd class="browse-kbd" aria-hidden="true">/</kbd><span class="visually-hidden" id="q-hint">Press slash from anywhere on the page to jump to this search box.</span>
+        </div>
+        <div class="explore-levels" id="explore-levels" role="group" aria-label="Study level"></div>
+      </div>
+    </section>
+    <nav class="cat-rail-wrap" aria-label="Categories: choose one or more">
+      <div class="container cat-rail-box">
+        <button type="button" class="cat-rail-btn cat-rail-btn--prev" data-rail="-1" aria-label="Scroll categories left" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+        <ul class="cat-rail" id="cat-rail"></ul>
+        <button type="button" class="cat-rail-btn cat-rail-btn--next" data-rail="1" aria-label="Scroll categories right"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      </div>
+    </nav>
+    <section class="section section--first browse" aria-labelledby="results-title">
+      <div class="container">
+        <div data-enrolment-notice></div>
+        <div class="browse-layout" id="browse">
+          <aside class="facets" id="facets" aria-labelledby="facets-title">
+            <div class="facets-head">
+              <h2 id="facets-title">Filters</h2>
+              <button type="button" class="link-btn" id="facets-clear" hidden>Clear all</button>
+              <button type="button" class="icon-btn facets-close" id="facets-close" aria-label="Close filters"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+            </div>
+            <form id="filters" class="facets-body" role="search" aria-label="Filter courses"></form>
+            <div class="facets-foot"><button type="button" class="btn btn--block" id="facets-done">Show courses</button></div>
+          </aside>
+          <div class="browse-main">
+            <div class="browse-bar">
+              <div class="browse-bar-left">
+                <button type="button" class="btn btn--ghost btn--sm facets-open" id="facets-open" aria-controls="facets" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filters <span class="facets-badge" id="facets-badge" hidden></span></button>
+                <h2 id="results-title" class="results-line" role="status" aria-live="polite"><span id="results-count">Courses</span></h2>
+              </div>
+              <div class="browse-bar-right">
+                <label for="sort" class="browse-sort-label">Sort</label>
+                <select id="sort" name="sort" form="filters">
+                  <option value="popular">Most popular</option>
+                  <option value="newest">Newest</option>
+                  <option value="rating">Highest rated</option>
+                  <option value="seats">Most seats left</option>
+                  <option value="price-asc">Price: low to high</option>
+                  <option value="price-desc">Price: high to low</option>
+                  <option value="title">Title A–Z</option>
+                </select>
+                <div class="view-toggle" role="group" aria-label="Layout">
+                  <button type="button" data-view="grid" aria-pressed="true" title="Grid"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg><span class="visually-hidden">Grid</span></button>
+                  <button type="button" data-view="list" aria-pressed="false" title="List"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="visually-hidden">List</span></button>
+                </div>
+              </div>
+            </div>
+            <ul class="active-filters" id="active-filters" aria-label="Filters in use" hidden></ul>
+            <div id="course-list" class="course-grid browse-grid"></div>
+          </div>
+        </div>
+        <div class="facets-scrim" id="facets-scrim" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="f-about">
+          <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="" width="36" height="36">
+            <span>eduEnroll <small>Online Course Registration</small></span>
+          </a>
+          <h2 id="f-about" class="visually-hidden">About <span data-brand="name">eduEnroll</span></h2>
+          <p>Short, practical online courses with simple registration, clear timetables and a friendly learning space.</p>
+        </section>
+        <nav aria-labelledby="f-explore">
+          <h2 id="f-explore">Explore</h2>
+          <ul>
+            <li><a href="courses.html">Course catalogue</a></li>
+            <li><a href="how-it-works.html">How it works and term dates</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+            <li><a href="login.html" data-auth-link>Log in</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="f-help">
+          <h2 id="f-help">Help</h2>
+          <ul>
+            <li><a href="about.html#faq">FAQs</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="privacy.html">Privacy &amp; ethics</a></li>
+            <li><a href="mailto:hello@eduenroll.example" data-brand="email">hello@eduenroll.example</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="f-news">
+          <h2 id="f-news">Term updates</h2>
+          <p>Get an email when registration opens.</p>
+          <form id="newsletter-form" class="newsletter" novalidate>
+            <label for="news-email" class="visually-hidden">Email address</label>
+            <input id="news-email" type="email" required placeholder="you@example.com" autocomplete="email">
+            <button class="btn btn--accent btn--sm" type="submit">Join</button>
+          </form>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span data-year>2026</span> <span data-brand="name">eduEnroll</span>. A student project for ICT726 – sample content only.</p>
+        <p class="mb-0"><a href="#main">Back to top &uarr;</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

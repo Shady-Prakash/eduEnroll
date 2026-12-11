@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-home>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>eduEnroll | Online Course Registration</title>
+  <meta name="description" content="eduEnroll makes it easy to find, compare and register for short online courses, then learn in a simple Moodle-style space.">
+  <meta name="theme-color" content="#0b5d4a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/brand.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/catalogue-data.js" defer></script>
+  <script src="js/lesson-content.js" defer></script>
+  <script src="js/model.js" defer></script>
+  <script src="js/demo-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/explore.js" defer></script>
+  <script src="js/home.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span>eduEnroll <small>Online Course Registration</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="bars" aria-hidden="true"></span> Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+        <li class="nav-explore"><a href="courses.html" data-explore>Explore</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="teachers.html">Teachers</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-search"><form class="site-search" action="courses.html" role="search"><label for="site-q" class="visually-hidden">Search courses</label><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.500-3.500"/></svg><input id="site-q" name="q" type="search" placeholder="Search courses" enterkeyhint="search"></form></li>
+        <li class="nav-cta"><a href="login.html" data-auth-link>Log in</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero hero--home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <a class="eyebrow" href="courses.html" id="hero-eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span id="hero-eyebrow-text">Browse this term's courses</span><span aria-hidden="true">→</span></a>
+          <h1 id="hero-title">Learn the skills for <span class="hl">your next step</span></h1>
+          <p class="lead"><strong data-brand="name">eduEnroll</strong> is an online course registration service. Find short courses for diploma, undergraduate and postgraduate study, taught live by people who do the work, then register, pay and learn chapter by chapter until you earn your certificate.</p>
+          <form class="hero-search" action="courses.html" role="search">
+            <label for="hero-q" class="visually-hidden">Search courses</label>
+            <span class="hero-search-box"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="hero-q" name="q" type="search" placeholder="What do you want to learn?"></span>
+            <button class="btn" type="submit">Search</button>
+          </form>
+          <div class="hero-popular" id="hero-popular" hidden><span id="hero-popular-label">Popular:</span><ul aria-labelledby="hero-popular-label"></ul></div>
+        </div>
+        <figure class="hero-media"><img src="images/hero-learner.webp" srcset="images/hero-learner-640.webp 640w, images/hero-learner.webp 1280w" sizes="(min-width: 900px) 46vw, 100vw" width="1280" height="1024" alt="A student taking an online video lesson on a laptop at a sunny desk, notebook open beside them" fetchpriority="high">
+          <span class="hero-float hero-float--a" aria-hidden="true"><span class="hero-float-icon">&#9654;</span><span><b>Live class</b> every week</span></span>
+          <span class="hero-float hero-float--b" aria-hidden="true"><span class="hero-float-icon">&#10003;</span><span><b>No clashes</b> on your timetable</span></span>
+          <span class="hero-float hero-float--c" aria-hidden="true"><span class="hero-float-icon">&#9733;</span><span><b>Certificate</b> when you finish</span></span>
+        </figure>
+      </div>
+    </section>
+
+    <div class="marquee" data-marquee aria-hidden="true"></div>
+
+    <section class="stats-band" aria-label="eduEnroll in numbers" id="stats-band" hidden>
+      <ul class="container stats" id="stats"></ul>
+    </section>
+
+    <section class="section" aria-labelledby="top-title" id="top-courses" hidden>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="top-title">Explore top courses</h2>
+          <p>Pick an area, narrow it to a topic, and slide through what's on offer this term.</p>
+        </div>
+        <div class="tc-groups" role="tablist" aria-labelledby="top-title" id="tc-groups"></div>
+        <div class="tc-panel" id="tc-panel" role="tabpanel">
+          <div class="tc-topics" id="tc-topics" role="group" aria-label="Topics"></div>
+          <div class="tc-rail-wrap">
+            <button type="button" class="tc-nav tc-nav--prev" data-tc-nav="-1" aria-label="Previous courses" aria-controls="tc-rail"></button>
+            <ul class="tc-rail" id="tc-rail" tabindex="-1"></ul>
+            <button type="button" class="tc-nav tc-nav--next" data-tc-nav="1" aria-label="Next courses" aria-controls="tc-rail"></button>
+          </div>
+          <a class="btn btn--ghost" id="tc-all" href="courses.html">Show all courses</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="paths-title">
+      <div class="container">
+        <div class="flex-between section-head section-head--wide" data-reveal>
+          <div>
+            <h2 id="paths-title" class="mb-0">Learning paths for every stage</h2>
+            <p class="mb-0">A set of courses for where you are now: start with a diploma, build a degree, or specialise.</p>
+          </div>
+          <a href="courses.html" class="link-arrow">All courses <span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="level-cards" id="level-cards" aria-label="Study levels"></ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="flex-between section-head section-head--wide" data-reveal>
+          <div>
+            <h2 id="featured-title" class="mb-0">Popular right now</h2>
+            <p class="mb-0" id="featured-sub">The best-rated courses you can still join this term.</p>
+          </div>
+          <a href="courses.html" id="featured-all" class="link-arrow">See all courses</a>
+        </div>
+        <div id="featured" class="course-grid course-grid--4" data-reveal></div>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="why-title">
+      <div class="container why">
+        <div class="why-intro" data-reveal>
+          <h2 id="why-title">Why learn here</h2>
+          <p>Real teachers, a clear weekly rhythm and feedback on your work, from your first chapter to your certificate.</p>
+          <a class="btn" href="how-it-works.html">See how it works</a>
+        </div>
+        <div class="why-copy">
+          <ul class="why-list">
+            <li data-reveal><span class="why-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></span><div><h3>Teachers who do the work</h3><p>Every course is led by a working professional, live each week, with recordings after class.</p></div></li>
+            <li data-reveal><span class="why-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg></span><div><h3>Chapters that fit your week</h3><p>Notes, a video lesson and a discussion in every chapter. Pick up where you stopped on any device.</p></div></li>
+            <li data-reveal><span class="why-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></span><div><h3>Practise and get feedback</h3><p>Quizzes, assignments and projects are marked by your teacher, with written feedback.</p></div></li>
+            <li data-reveal><span class="why-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="m9 13-2 8 5-3 5 3-2-8"/></svg></span><div><h3>A certificate you can share</h3><p>Finish every lesson to print a certificate of completion, or save it as a PDF.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="how-title">
+      <div class="container">
+        <div class="flex-between section-head section-head--wide" data-reveal>
+          <div>
+            <p class="kicker">How registration works</p>
+            <h2 id="how-title" class="mb-0">Registered in four steps</h2>
+          </div>
+          <a href="how-it-works.html" class="link-arrow">The full guide <span aria-hidden="true">→</span></a>
+        </div>
+        <ol class="steps-line">
+          <li data-reveal><h3>Choose</h3><p>Pick up to four courses on your timetable. We flag clashes as you go.</p></li>
+          <li data-reveal><h3>Register</h3><p>One form: your details, then a test card. The fee is held, not taken.</p></li>
+          <li data-reveal><h3>Get approved</h3><p>An administrator confirms your place and the fee is taken.</p></li>
+          <li data-reveal><h3>Start learning</h3><p>Lessons, deadlines and grades appear in your dashboard.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="quotes-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="kicker">Stories</p>
+          <h2 id="quotes-title">What learners say</h2>
+          <p>Sample testimonials written for this prototype.</p>
+        </div>
+        <div class="quote-grid">
+          <figure class="quote" data-reveal>
+            <blockquote><p>I registered for two evening courses on my phone during lunch. The clash warning stopped me picking two Monday classes.</p></blockquote>
+            <figcaption><span class="quote-avatar" aria-hidden="true">PN</span><span>Priya N.<small>Student</small></span></figcaption>
+          </figure>
+          <figure class="quote" data-reveal>
+            <blockquote><p>Everything for my course is in one place: the videos, the handouts and my grades. It feels like Udemy, with a real teacher.</p></blockquote>
+            <figcaption><span class="quote-avatar" aria-hidden="true">TB</span><span>Tom B.<small>Student</small></span></figcaption>
+          </figure>
+          <figure class="quote" data-reveal>
+            <blockquote><p>I build each chapter once, add the slides and worksheet, and see exactly what my students will see.</p></blockquote>
+            <figcaption><span class="quote-avatar" aria-hidden="true">EC</span><span>Emma C.<small>Teacher</small></span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container faq">
+        <div class="section-head" data-reveal>
+          <h2 id="faq-title">Frequently asked questions</h2>
+          <p>Can't find your answer? <a href="contact.html">Contact us</a>.</p>
+        </div>
+        <div class="faq-list">
+          <details data-reveal><summary>Who are the courses for?</summary><p>Diploma, undergraduate and postgraduate students, and anyone who wants a practical skill. Each course says which study levels it suits, and the catalogue can filter by them.</p></details>
+          <details data-reveal><summary>How do classes work?</summary><p>Each course has one live class a week, online or on campus. Between classes you work through that week's chapter: notes, a video lesson and a discussion.</p></details>
+          <details data-reveal><summary>How many courses can I take?</summary><p>Up to four a term. When you choose, the timetable warns you about clashing classes and any course you need to finish first.</p></details>
+          <details data-reveal><summary>When do I pay?</summary><p>When you register, the fee is held on your card. It's only taken once an administrator approves your place, and it's released if they don't.</p></details>
+          <details data-reveal><summary>Do I get a certificate?</summary><p>Yes. Finish every lesson in a course and your certificate of completion is ready to print or save as a PDF.</p></details>
+          <details data-reveal><summary>Can I try a course first?</summary><p>Yes. Every course page lists its chapters and lessons, and teachers can make lessons free to watch before you register.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container">
+        <div>
+          <h2 id="cta-title" data-fill="cta-title">Register for next term</h2>
+          <p data-fill="cta-text">Log in to choose your courses.</p>
+        </div>
+        <a class="btn" href="login.html" data-auth-link>Log in to register</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer--flush">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="f-about">
+          <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="" width="36" height="36">
+            <span>eduEnroll <small>Online Course Registration</small></span>
+          </a>
+          <h2 id="f-about" class="visually-hidden">About <span data-brand="name">eduEnroll</span></h2>
+          <p>Short, practical online courses with simple registration, clear timetables and a friendly learning space.</p>
+        </section>
+        <nav aria-labelledby="f-explore">
+          <h2 id="f-explore">Explore</h2>
+          <ul>
+            <li><a href="courses.html">Course catalogue</a></li>
+            <li><a href="how-it-works.html">How it works and term dates</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+            <li><a href="login.html" data-auth-link>Log in</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="f-help">
+          <h2 id="f-help">Help</h2>
+          <ul>
+            <li><a href="about.html#faq">FAQs</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="privacy.html">Privacy &amp; ethics</a></li>
+            <li><a href="mailto:hello@eduenroll.example" data-brand="email">hello@eduenroll.example</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="f-news">
+          <h2 id="f-news">Term updates</h2>
+          <p>Get an email when registration opens.</p>
+          <form id="newsletter-form" class="newsletter" novalidate>
+            <label for="news-email" class="visually-hidden">Email address</label>
+            <input id="news-email" type="email" required placeholder="you@example.com" autocomplete="email">
+            <button class="btn btn--accent btn--sm" type="submit">Join</button>
+          </form>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span data-year>2026</span> <span data-brand="name">eduEnroll</span>. A student project for ICT726 – sample content only.</p>
+        <p class="mb-0"><a href="#main">Back to top &uarr;</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

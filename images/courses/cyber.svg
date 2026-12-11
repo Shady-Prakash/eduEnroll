@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="A shield with a padlock and a key">
+<title>A shield with a padlock and a key</title>
+<rect width="640" height="360" fill="#e5e1fa"/>
+<circle cx="560" cy="60" r="120" fill="#ffffff" opacity="0.45"/>
+<circle cx="70" cy="330" r="110" fill="#ffffff" opacity="0.35"/>
+<circle cx="600" cy="300" r="26" fill="#44389a" opacity="0.12"/>
+<circle cx="60" cy="70" r="14" fill="#44389a" opacity="0.16"/>
+<ellipse cx="320" cy="320" rx="210" ry="14" fill="#332a78" opacity="0.10"/>
+
+<path d="M320 52l130 46v80c0 74-56 118-130 142-74-24-130-68-130-142V98z" fill="#44389a" stroke="#332a78" stroke-width="5" stroke-linejoin="round"/>
+<path d="M320 76l104 36v66c0 58-44 94-104 114z" fill="#332a78" opacity=".25"/>
+<rect x="270" y="160" width="100" height="84" rx="14" fill="#ffffff" stroke="#332a78" stroke-width="5"/>
+<path d="M290 160v-22a30 30 0 0 1 60 0v22" fill="none" stroke="#ffffff" stroke-width="12"/>
+<path d="M290 160v-22a30 30 0 0 1 60 0v22" fill="none" stroke="#332a78" stroke-width="5"/>
+<circle cx="320" cy="196" r="11" fill="#332a78"/><rect x="315" y="200" width="10" height="24" rx="4" fill="#332a78"/>
+<circle cx="500" cy="250" r="26" fill="#ffc94d" stroke="#332a78" stroke-width="5"/><circle cx="500" cy="250" r="9" fill="#e5e1fa" stroke="#332a78" stroke-width="3"/>
+<path d="M476 262l-60 34M446 280l10 16M432 288l8 14" stroke="#332a78" stroke-width="6" stroke-linecap="round"/>
+<g fill="#332a78" opacity=".5"><rect x="130" y="110" width="36" height="8" rx="4"/><rect x="118" y="130" width="48" height="8" rx="4"/><rect x="130" y="150" width="36" height="8" rx="4"/></g>
+<path d="M140 240l12 12 22-24" fill="none" stroke="#44389a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>

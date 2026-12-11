@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teachers | eduEnroll</title>
+  <meta name="description" content="Meet the teachers behind eduEnroll courses: their study areas, courses and ratings.">
+  <meta name="theme-color" content="#0b5d4a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/brand.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/catalogue-data.js" defer></script>
+  <script src="js/lesson-content.js" defer></script>
+  <script src="js/model.js" defer></script>
+  <script src="js/demo-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/explore.js" defer></script>
+  <script src="js/faculty.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span>eduEnroll <small>Online Course Registration</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="bars" aria-hidden="true"></span> Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+        <li class="nav-explore"><a href="courses.html" data-explore>Explore</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="teachers.html" aria-current="page">Teachers</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-search"><form class="site-search" action="courses.html" role="search"><label for="site-q" class="visually-hidden">Search courses</label><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.500-3.500"/></svg><input id="site-q" name="q" type="search" placeholder="Search courses" enterkeyhint="search"></form></li>
+        <li class="nav-cta"><a href="login.html" data-auth-link>Log in</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-banner page-banner--rich">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol><li><a href="index.html">Home</a></li><li aria-current="page">Teachers</li></ol>
+        </nav>
+        <p class="kicker">Our teachers</p>
+        <h1>Learn from people who do the work</h1>
+        <p>Every course is written and taught by one teacher, who answers your questions, marks your work and replies to reviews.</p>
+        <p class="banner-meta" id="faculty-count"></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faculty-title">
+      <div class="container">
+        <h2 id="faculty-title" class="visually-hidden">Teachers and their courses</h2>
+        <ul class="faculty-grid" id="faculty"></ul>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="photos-title">
+      <div class="container">
+        <div class="flex-between section-head section-head--wide" data-reveal>
+          <div>
+            <p class="kicker">Learning in action</p>
+            <h2 id="photos-title" class="mb-0">Classes, workshops and certificate day</h2>
+          </div>
+          <div class="chips mb-0" id="gallery-filter" role="group" aria-label="Filter photos"></div>
+        </div>
+        <p class="results-line" id="gallery-count" role="status" aria-live="polite"></p>
+        <ul class="gallery-grid" id="gallery"></ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="teach-title">
+      <div class="container">
+        <div class="teach-band" data-reveal>
+          <div>
+            <p class="kicker">Teach with us</p>
+            <h2 id="teach-title">Share what you know</h2>
+            <p>Teachers build courses chapter by chapter: video lessons, readings, downloadable resources and quizzes, with a preview of exactly what students see.</p>
+          </div>
+          <a class="btn" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+      <button class="lb-btn lb-close" type="button" aria-label="Close image viewer">✕</button>
+      <button class="lb-btn lb-prev" type="button" aria-label="Previous image">‹</button>
+      <figure>
+        <img id="lb-img" src="images/gallery/campus.webp" alt="" loading="lazy">
+        <figcaption id="lb-cap"></figcaption>
+      </figure>
+      <button class="lb-btn lb-next" type="button" aria-label="Next image">›</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="f-about">
+          <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="" width="36" height="36">
+            <span>eduEnroll <small>Online Course Registration</small></span>
+          </a>
+          <h2 id="f-about" class="visually-hidden">About <span data-brand="name">eduEnroll</span></h2>
+          <p>Short, practical online courses with simple registration, clear timetables and a friendly learning space.</p>
+        </section>
+        <nav aria-labelledby="f-explore">
+          <h2 id="f-explore">Explore</h2>
+          <ul>
+            <li><a href="courses.html">Course catalogue</a></li>
+            <li><a href="how-it-works.html">How it works and term dates</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+            <li><a href="login.html" data-auth-link>Log in</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="f-help">
+          <h2 id="f-help">Help</h2>
+          <ul>
+            <li><a href="about.html#faq">FAQs</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="privacy.html">Privacy &amp; ethics</a></li>
+            <li><a href="mailto:hello@eduenroll.example" data-brand="email">hello@eduenroll.example</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="f-news">
+          <h2 id="f-news">Term updates</h2>
+          <p>Get an email when registration opens.</p>
+          <form id="newsletter-form" class="newsletter" novalidate>
+            <label for="news-email" class="visually-hidden">Email address</label>
+            <input id="news-email" type="email" required placeholder="you@example.com" autocomplete="email">
+            <button class="btn btn--accent btn--sm" type="submit">Join</button>
+          </form>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span data-year>2026</span> <span data-brand="name">eduEnroll</span>. A student project for ICT726 – sample content only.</p>
+        <p class="mb-0"><a href="#main">Back to top &uarr;</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

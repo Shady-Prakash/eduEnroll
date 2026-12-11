@@ -1,0 +1,18 @@
+{
+  "name": "online-course-registration",
+  "version": "1.0.0",
+  "description": "eduEnroll: online course registration website (ICT726 Assignment 3)",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "browser-sync start --server --listen localhost --port 3000 --no-ui --no-ghost-mode --no-notify --files \"*.html\" \"dashboard/*.html\" \"css/*.css\" \"js/*.js\" \"images/**/*\"",
+    "dev": "yarn start",
+    "check:styles": "node tools/check-styles.js"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4"
+  },
+  "resolutions": {
+    "ws": "^8.23.0"
+  }
+}

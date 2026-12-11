@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Two phones showing app screens">
+<title>Two phones showing app screens</title>
+<rect width="640" height="360" fill="#edf2d4"/>
+<circle cx="560" cy="60" r="120" fill="#ffffff" opacity="0.45"/>
+<circle cx="70" cy="330" r="110" fill="#ffffff" opacity="0.35"/>
+<circle cx="600" cy="300" r="26" fill="#556510" opacity="0.12"/>
+<circle cx="60" cy="70" r="14" fill="#556510" opacity="0.16"/>
+<ellipse cx="320" cy="320" rx="210" ry="14" fill="#3d490a" opacity="0.10"/>
+
+<rect x="200" y="50" width="140" height="260" rx="24" fill="#3d490a"/>
+<rect x="212" y="72" width="116" height="216" rx="12" fill="#ffffff"/>
+<rect x="250" y="58" width="40" height="6" rx="3" fill="#ffffff" opacity=".5"/>
+<rect x="224" y="86" width="92" height="56" rx="10" fill="#556510"/>
+<circle cx="246" cy="114" r="12" fill="#ffc94d"/><rect x="266" y="106" width="40" height="8" rx="4" fill="#ffffff"/><rect x="266" y="120" width="28" height="8" rx="4" fill="#ffffff" opacity=".6"/>
+<rect x="224" y="154" width="92" height="22" rx="8" fill="#edf2d4"/><rect x="224" y="184" width="92" height="22" rx="8" fill="#edf2d4"/><rect x="224" y="214" width="92" height="22" rx="8" fill="#edf2d4"/>
+<rect x="244" y="252" width="52" height="22" rx="11" fill="#556510"/>
+<rect x="360" y="96" width="120" height="224" rx="22" fill="#556510" stroke="#3d490a" stroke-width="4"/>
+<rect x="372" y="116" width="96" height="182" rx="10" fill="#ffffff"/>
+<g fill="#edf2d4" stroke="#556510" stroke-width="3"><rect x="382" y="128" width="34" height="34" rx="9"/><rect x="424" y="128" width="34" height="34" rx="9"/><rect x="382" y="170" width="34" height="34" rx="9"/></g>
+<rect x="424" y="170" width="34" height="34" rx="9" fill="#ffc94d"/>
+<path d="M386 226h68M386 244h50M386 262h60" stroke="#3d490a" stroke-width="6" stroke-linecap="round" opacity=".3"/>
+<circle cx="150" cy="120" r="26" fill="#ffc94d" stroke="#3d490a" stroke-width="4"/><text x="150" y="129" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#3d490a">2</text>
+
+</svg>

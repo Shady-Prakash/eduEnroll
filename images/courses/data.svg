@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="A dashboard with a bar chart, a line chart and a magnifying glass">
+<title>A dashboard with a bar chart, a line chart and a magnifying glass</title>
+<rect width="640" height="360" fill="#d5eef2"/>
+<circle cx="560" cy="60" r="120" fill="#ffffff" opacity="0.45"/>
+<circle cx="70" cy="330" r="110" fill="#ffffff" opacity="0.35"/>
+<circle cx="600" cy="300" r="26" fill="#0b6c7d" opacity="0.12"/>
+<circle cx="60" cy="70" r="14" fill="#0b6c7d" opacity="0.16"/>
+<ellipse cx="320" cy="320" rx="210" ry="14" fill="#084c58" opacity="0.10"/>
+
+<rect x="120" y="70" width="300" height="220" rx="16" fill="#ffffff" stroke="#084c58" stroke-width="4"/>
+<path d="M150 260h240" stroke="#084c58" stroke-width="4" stroke-linecap="round"/>
+<rect x="164" y="190" width="34" height="70" rx="6" fill="#0b6c7d" opacity=".45"/>
+<rect x="212" y="150" width="34" height="110" rx="6" fill="#0b6c7d" opacity=".7"/>
+<rect x="260" y="170" width="34" height="90" rx="6" fill="#0b6c7d"/>
+<rect x="308" y="110" width="34" height="150" rx="6" fill="#084c58"/>
+<path d="M164 130l48-24 48 18 48-40 48 10" fill="none" stroke="#ffc94d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="356" cy="94" r="8" fill="#ffc94d" stroke="#084c58" stroke-width="3"/>
+<rect x="440" y="80" width="110" height="80" rx="14" fill="#0b6c7d"/>
+<circle cx="476" cy="120" r="24" fill="none" stroke="#ffffff" stroke-width="10" opacity=".4"/>
+<path d="M476 96a24 24 0 0 1 22 33" fill="none" stroke="#ffffff" stroke-width="10"/>
+<rect x="508" y="108" width="28" height="8" rx="4" fill="#ffffff"/><rect x="508" y="124" width="20" height="8" rx="4" fill="#ffffff" opacity=".6"/>
+<circle cx="480" cy="230" r="42" fill="#ffffff" fill-opacity=".6" stroke="#084c58" stroke-width="8"/>
+<path d="M510 260l36 36" stroke="#084c58" stroke-width="14" stroke-linecap="round"/>
+<path d="M462 238l12-14 12 8 14-18" fill="none" stroke="#0b6c7d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>

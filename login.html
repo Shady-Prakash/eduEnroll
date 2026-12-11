@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-access="guest">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | eduEnroll</title>
+  <meta name="description" content="Log in to your eduEnroll dashboard to choose courses, register and learn.">
+  <meta name="theme-color" content="#0b5d4a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/brand.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/catalogue-data.js" defer></script>
+  <script src="js/lesson-content.js" defer></script>
+  <script src="js/model.js" defer></script>
+  <script src="js/demo-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/explore.js" defer></script>
+  <script src="js/login.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span>eduEnroll <small>Online Course Registration</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="bars" aria-hidden="true"></span> Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+        <li class="nav-explore"><a href="courses.html" data-explore>Explore</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="teachers.html">Teachers</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-search"><form class="site-search" action="courses.html" role="search"><label for="site-q" class="visually-hidden">Search courses</label><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.500-3.500"/></svg><input id="site-q" name="q" type="search" placeholder="Search courses" enterkeyhint="search"></form></li>
+        <li class="nav-cta"><a href="login.html" data-auth-link aria-current="page">Log in</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="section section--first">
+      <div class="container login-layout">
+        <form id="login-form" class="form-card" novalidate>
+          <h1>Log in</h1>
+          <p class="text-muted">Choose courses, register and learn in your dashboard.</p>
+          <noscript><p class="alert alert--error">Please turn on JavaScript to log in.</p></noscript>
+          <div id="login-alert" class="alert alert--error" role="alert"></div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required autocomplete="username" aria-describedby="email-err">
+            <span class="field-error" id="email-err"></span>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" required autocomplete="current-password" aria-describedby="password-err">
+            <span class="field-error" id="password-err"></span>
+          </div>
+          <div class="choice"><input type="checkbox" id="show-password"><label for="show-password">Show password</label></div>
+          <button class="btn btn--block" type="submit">Log in</button>
+        </form>
+        <section class="demo-accounts" id="demo-accounts" aria-labelledby="demo-title">
+          <h2 id="demo-title">Demo accounts</h2>
+          <p>This is a prototype, so use a sample account. Please don't enter a real password.</p>
+          <ul>
+            <li><div><strong>Student</strong><span>student@eduenroll.example</span></div><button class="btn btn--sm btn--ghost" type="button" data-role="student">Log in<span class="visually-hidden"> as student</span></button></li>
+            <li><div><strong>Teacher</strong><span>teacher@eduenroll.example</span></div><button class="btn btn--sm btn--ghost" type="button" data-role="teacher">Log in<span class="visually-hidden"> as teacher</span></button></li>
+            <li><div><strong>Admin</strong><span>admin@eduenroll.example</span></div><button class="btn btn--sm btn--ghost" type="button" data-role="admin">Log in<span class="visually-hidden"> as admin</span></button></li>
+          </ul>
+          <p class="mb-0">Password for all three: <code>demo1234</code></p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="f-about">
+          <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="" width="36" height="36">
+            <span>eduEnroll <small>Online Course Registration</small></span>
+          </a>
+          <h2 id="f-about" class="visually-hidden">About <span data-brand="name">eduEnroll</span></h2>
+          <p>Short, practical online courses with simple registration, clear timetables and a friendly learning space.</p>
+        </section>
+        <nav aria-labelledby="f-explore">
+          <h2 id="f-explore">Explore</h2>
+          <ul>
+            <li><a href="courses.html">Course catalogue</a></li>
+            <li><a href="how-it-works.html">How it works and term dates</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+            <li><a href="login.html" data-auth-link>Log in</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="f-help">
+          <h2 id="f-help">Help</h2>
+          <ul>
+            <li><a href="about.html#faq">FAQs</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="privacy.html">Privacy &amp; ethics</a></li>
+            <li><a href="mailto:hello@eduenroll.example" data-brand="email">hello@eduenroll.example</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="f-news">
+          <h2 id="f-news">Term updates</h2>
+          <p>Get an email when registration opens.</p>
+          <form id="newsletter-form" class="newsletter" novalidate>
+            <label for="news-email" class="visually-hidden">Email address</label>
+            <input id="news-email" type="email" required placeholder="you@example.com" autocomplete="email">
+            <button class="btn btn--accent btn--sm" type="submit">Join</button>
+          </form>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span data-year>2026</span> <span data-brand="name">eduEnroll</span>. A student project for ICT726 – sample content only.</p>
+        <p class="mb-0"><a href="#main">Back to top &uarr;</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
